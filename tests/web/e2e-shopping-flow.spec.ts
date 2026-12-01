@@ -26,7 +26,7 @@ import { RandomDataUtil } from '../../utils/dataGenerator';
 
 test.setTimeout(120_000);
 
-test('End-to-End Shopping Flow @master @sanity @end-to-end', async ({
+test('End-to-End Shopping Flow @master @sanity @e2e', async ({
     homePage, registerPage, accountSuccessPage, loginPage, accountPage, logoutPage, productPage, cartPage
 }) => {
     // Generate unique customer data
