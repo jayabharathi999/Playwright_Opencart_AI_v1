@@ -23,7 +23,7 @@ pipeline {
   parameters {
     choice(
       name: 'TEST_SUITE',
-      choices: ['test:master', 'test:e2e', 'test:sanity', 'test:regression', 'test:api', 'test:web', 'test:datadriven'],
+      choices: ['test:api', 'test:e2e', 'test:sanity', 'test:regression', 'test:master', 'test:web', 'test:datadriven'],
       description: 'Select the test suite to run'
     )
     choice(
